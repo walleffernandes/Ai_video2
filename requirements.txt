@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+opencv-python
+torch
+torchvision
+torchaudio
+librosa
+ffmpeg-python
+scikit-learn
